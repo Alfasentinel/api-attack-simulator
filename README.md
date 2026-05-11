@@ -2,7 +2,7 @@
 
 A free CLI tool for simulating API attack patterns against your own development and staging endpoints — so you can verify your defenses are working before an attacker finds out they're not.
 
-Built and maintained by [Alfasentinel](https://alfasentinel.io).
+Built and maintained by [Alfasentinel](https://alfasentinel.com).
 
 ---
 
@@ -93,7 +93,7 @@ BRUTE_FORCE
 
 ## Use with ApiSentinel
 
-This tool pairs with [ApiSentinel](https://apisentinel.io) — run the simulator against your staging environment with ApiSentinel active to verify all four detectors fire as expected before you go to production.
+This tool pairs with [ApiSentinel](https://alfasentinel.com) — run the simulator against your staging environment with ApiSentinel active to verify all four detectors fire as expected before you go to production.
 
 ```bash
 # Test your ApiSentinel integration end-to-end
@@ -125,4 +125,4 @@ PRs welcome. Useful additions:
 
 MIT — free to use, modify, and distribute.
 
-Built by [Alfasentinel](https://alfasentinel.io) | hello@apisentinel.io
+Built by [Alfasentinel](https://alfasentinel.com) | contact@alfasentinel.com
